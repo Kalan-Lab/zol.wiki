@@ -3,3 +3,19 @@
 Interested in finding homologous instances of a gene-cluster in target genomes? Check out how to prepare target genomes and perform such searches on the [prepTG](https://github.com/Kalan-Lab/zol/wiki/1.-more-info-on-prepTG) and [fai](https://github.com/Kalan-Lab/zol/wiki/2.-more-info-on-fai) wiki pages.
 
 Interested in evolutionary analysis of a set of related gene-clusters in GenBank format with CDS features available? Check out the [zol](https://github.com/Kalan-Lab/zol/wiki/3.-more-info-on-zol/) wiki page.
+
+## Contents
+
+[1. more info on prepTG](https://github.com/Kalan-Lab/zol/wiki/1.-more-info-on-prepTG)
+
+[2. more info on fai](https://github.com/Kalan-Lab/zol/wiki/2.-more-info-on-fai)
+
+[3. more info on zol](https://github.com/Kalan-Lab/zol/wiki/3.-more-info-on-zol)
+
+[4. basic usage examples](https://github.com/Kalan-Lab/zol/wiki/4.-basic-usage-examples)
+
+[5. tutorial ‐ a typical analysis](https://github.com/Kalan-Lab/zol/wiki/5.-tutorial-%E2%80%90-a-typical-analysis)
+
+[6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
+
+[7. premade prepTG dbs](https://github.com/Kalan-Lab/zol/wiki/7.-premade-prepTG-dbs)
