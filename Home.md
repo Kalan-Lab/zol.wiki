@@ -19,3 +19,5 @@ Interested in evolutionary analysis of a set of related gene-clusters in GenBank
 [6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
 
 [7. premade prepTG dbs](https://github.com/Kalan-Lab/zol/wiki/7.-premade-prepTG-dbs)
+
+[8. overview of prior updates](https://github.com/Kalan-Lab/zol/wiki/8.-overview-of-prior-updates)
