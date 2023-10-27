@@ -6,7 +6,7 @@ Interested in evolutionary analysis of a set of related gene-clusters in GenBank
 
 ## Contents
 
-[0. overview major result files](https://github.com/Kalan-Lab/zol/wiki/0.-overview-major-result-files)
+[0. overview of major result files](https://github.com/Kalan-Lab/zol/wiki/0.-overview-of-major-result-files)
 
 [1. more info on prepTG](https://github.com/Kalan-Lab/zol/wiki/1.-more-info-on-prepTG)
 
