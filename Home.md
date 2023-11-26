@@ -26,6 +26,6 @@ Interested in evolutionary analysis of a set of related gene-clusters in GenBank
 
 [9. more info on abon](https://github.com/Kalan-Lab/zol/wiki/9.-more-info-on-abon)
 
-[9.2 more info on atpoc](https://github.com/Kalan-Lab/zol/wiki/9.2-more-on-atpoc)
+[9.2 more info on atpoc](https://github.com/Kalan-Lab/zol/wiki/9.2-more-info-on-atpoc)
 
-[9.3 more info on apos](https://github.com/Kalan-Lab/zol/wiki/9.3-more-on-apos)
+[9.3 more info on apos](https://github.com/Kalan-Lab/zol/wiki/9.3-more-info-on-apos)
