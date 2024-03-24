@@ -18,6 +18,8 @@ Interested in evolutionary analysis of a set of related gene-clusters in GenBank
 
 [4. basic usage examples](https://github.com/Kalan-Lab/zol/wiki/4.-basic-usage-examples)
 
+[4.1 selecting parameters for fai and zol](https://github.com/Kalan-Lab/zol/wiki/4.1.-selecting-parameters-for-fai-and-zol)
+
 [5. tutorial ‐ a detailed walkthrough](https://github.com/Kalan-Lab/zol/wiki/5.-tutorial-%E2%80%90-a-detailed-walkthrough)
 
 [6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
