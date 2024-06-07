@@ -34,10 +34,10 @@ Interested in evolutionary analysis of a set of related gene-clusters in GenBank
 
 [8. overview of prior updates](https://github.com/Kalan-Lab/zol/wiki/8.-overview-of-prior-updates)
 
-[9. more info on abon](https://github.com/Kalan-Lab/zol/wiki/9.-more-info-on-abon)
+[9. more info on assessing BGC-ome novelty for a strain using abon](https://github.com/Kalan-Lab/zol/wiki/9.-more-info-on-abon)
 
-[9.2 more info on atpoc](https://github.com/Kalan-Lab/zol/wiki/9.2-more-info-on-atpoc)
+[9.2 more info on assessing phage-ome novelty for a strain using atpoc](https://github.com/Kalan-Lab/zol/wiki/9.2-more-info-on-atpoc)
 
-[9.3 more info on apos](https://github.com/Kalan-Lab/zol/wiki/9.3-more-info-on-apos)
+[9.3 more info on assessing plasmid-ome novelty for a strain using apos](https://github.com/Kalan-Lab/zol/wiki/9.3-more-info-on-apos)
 
 ![zol_overview](https://github.com/Kalan-Lab/zol/assets/4260723/36b95c57-f490-49b7-861b-317e2c82fe21)
