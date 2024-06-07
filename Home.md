@@ -24,6 +24,10 @@ Interested in evolutionary analysis of a set of related gene-clusters in GenBank
 
 [5.2 tips and recs for gene cluster neighborhood visualization](https://github.com/Kalan-Lab/zol/wiki/5.2-tips-and-recs-for-gene-cluster-neighborhood-visualization)
 
+[5.3 visualization of 1000s of gene clusters using cgc](https://github.com/Kalan-Lab/zol/wiki/5.3-visualization-of-1000s-of-gene-clusters-using-cgc)
+
+[5.4 horizontal or lateral transfer assessment of gene clusters using salt](https://github.com/Kalan-Lab/zol/wiki/5.4-horizontal-or-lateral-transfer-assessment-of-gene-clusters-using-salt)
+
 [6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
 
 [7. premade prepTG dbs](https://github.com/Kalan-Lab/zol/wiki/7.-premade-prepTG-dbs)
