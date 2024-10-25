@@ -1,5 +1,3 @@
-## Welcome to the zol (&fai) wiki!
-
 ## Contents
 
 * [0. overview of major result files](https://github.com/Kalan-Lab/zol/wiki/0.-overview-of-major-result-files)
