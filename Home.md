@@ -9,7 +9,7 @@
 * [5. tutorial ‐ a detailed walkthrough](https://github.com/Kalan-Lab/zol/wiki/5.-tutorial-%E2%80%90-a-detailed-walkthrough)
 * [5.1 tutorial for using zol with output from fast.genomics and CAGECAT](https://github.com/Kalan-Lab/zol/wiki/5.1-tutorial-for-using-zol-with-output-from-fast.genomics-and-CAGECAT)
 * [5.2 tips and recs for gene cluster neighborhood visualization](https://github.com/Kalan-Lab/zol/wiki/5.2-tips-and-recs-for-gene-cluster-neighborhood-visualization)
-* [5.3 visualization of 1000s of gene clusters using cgc](https://github.com/Kalan-Lab/zol/wiki/5.3-visualization-of-1000s-of-gene-clusters-using-cgc)
+* [5.3 visualization of 1000s of gene clusters using cgc or cgcg](https://github.com/Kalan-Lab/zol/wiki/5.3-visualization-of-1000s-of-gene-clusters-using-cgc-or-cgcg)
 * [5.4 horizontal or lateral transfer assessment of gene clusters using salt](https://github.com/Kalan-Lab/zol/wiki/5.4-horizontal-or-lateral-transfer-assessment-of-gene-clusters-using-salt)
 * [6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
 * [7. premade prepTG dbs](https://github.com/Kalan-Lab/zol/wiki/7.-premade-prepTG-dbs)
