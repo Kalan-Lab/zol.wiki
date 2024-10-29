@@ -49,6 +49,6 @@ salt is a program to assess support for lateral/horizontal transfer per gene clu
 
 ### zol-scape
 
-zol-scape is a simple wrapper to run zol for all GCFs determined by BiG-SCAPE. It simplifies the process to apply zol to complement CORASON visual results for folks who use BiG-SCAPE. We also have zol integrated into lsaBGC-Pan, which similarly to BiG-SCAPE determines GCFs.
+[BiG-SCAPE](https://github.com/medema-group/BiG-SCAPE) is a great and light-weight program for systematically inferring gene cluster families (GCFs) based on domain sequences. zol-scape is a simple wrapper to run zol for all GCFs determined by BiG-SCAPE and complement [CORASON](https://github.com/nselem/corason) visual results. We also have zol integrated into [*lsa*BGC-Pan](https://github.com/Kalan-Lab/lsaBGC-Pan), which similarly to BiG-SCAPE determines GCFs but has some differences in functionality and approach. 
 
 ![zol_overview](https://github.com/Kalan-Lab/zol/assets/4260723/36b95c57-f490-49b7-861b-317e2c82fe21)
