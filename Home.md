@@ -47,4 +47,8 @@ abon, atpoc, and apos allow users to check if BGCs, temperate phages, and plasmi
 
 salt is a program to assess support for lateral/horizontal transfer per gene cluster instance detected by fai. It reports stats such as codon usage dissimilarity between gene clusters genes and genes in the background genome, whether plasmid/virus-associated proteins are found on the same scaffold as the gene cluster instance, and how distant the gene cluster instances is from transposons.
 
+### zol-scape
+
+zol-scape is a simple wrapper to run zol for all GCFs determined by BiG-SCAPE. It simplifies the process to apply zol to complement CORASON visual results for folks who use BiG-SCAPE. We also have zol integrated into lsaBGC-Pan, which similarly to BiG-SCAPE determines GCFs.
+
 ![zol_overview](https://github.com/Kalan-Lab/zol/assets/4260723/36b95c57-f490-49b7-861b-317e2c82fe21)
