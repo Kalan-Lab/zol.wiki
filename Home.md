@@ -11,7 +11,7 @@
 * [5.2 tips and recs for gene cluster neighborhood visualization](https://github.com/Kalan-Lab/zol/wiki/5.2-tips-and-recs-for-gene-cluster-neighborhood-visualization)
 * [5.3 visualization of 1000s of gene clusters using cgc or cgcg](https://github.com/Kalan-Lab/zol/wiki/5.3-visualization-of-1000s-of-gene-clusters-using-cgc-or-cgcg)
 * [5.4 horizontal or lateral transfer assessment of gene clusters using salt](https://github.com/Kalan-Lab/zol/wiki/5.4-horizontal-or-lateral-transfer-assessment-of-gene-clusters-using-salt)
-* [5.5 tutorial on single protein query detection of homologs](https://github.com/Kalan-Lab/zol/wiki/5.5-tutorial-on-single-protein-query-detection-of-homologs)
+* [5.5 tutorial on detection of homologs and their contexts from a single protein query](https://github.com/Kalan-Lab/zol/wiki/5.5-tutorial-on-detection-of-homologs-and-their-contexts-from-a-single-protein-query)
 * [6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
 * [7. premade prepTG dbs](https://github.com/Kalan-Lab/zol/wiki/7.-premade-prepTG-dbs)
 * [8. overview of prior updates](https://github.com/Kalan-Lab/zol/wiki/8.-overview-of-prior-updates)
