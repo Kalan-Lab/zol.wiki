@@ -14,7 +14,6 @@
 * [5.5 tutorial on detection of homologs and their contexts from a single protein query](https://github.com/Kalan-Lab/zol/wiki/5.5-tutorial-on-detection-of-homologs-and-their-contexts-from-a-single-protein-query)
 * [6. dependencies](https://github.com/Kalan-Lab/zol/wiki/6.-dependencies)
 * [7. premade prepTG dbs](https://github.com/Kalan-Lab/zol/wiki/7.-premade-prepTG-dbs)
-* [8. overview of prior updates](https://github.com/Kalan-Lab/zol/wiki/8.-overview-of-prior-updates)
 * [9. more info on assessing BGC-ome novelty for a strain using abon](https://github.com/Kalan-Lab/zol/wiki/9.-more-info-on-abon)
 * [9.2 more info on assessing phage-ome novelty for a strain using atpoc](https://github.com/Kalan-Lab/zol/wiki/9.2-more-info-on-atpoc)
 * [9.3 more info on assessing plasmid-ome novelty for a strain using apos](https://github.com/Kalan-Lab/zol/wiki/9.3-more-info-on-apos)
