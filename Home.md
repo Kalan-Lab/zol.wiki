@@ -18,6 +18,18 @@
 * [9.2 more info on assessing phage-ome novelty for a strain using atpoc](https://github.com/Kalan-Lab/zol/wiki/9.2-more-info-on-atpoc)
 * [9.3 more info on assessing plasmid-ome novelty for a strain using apos](https://github.com/Kalan-Lab/zol/wiki/9.3-more-info-on-apos)
 
+## What's new in v1.8.0
+
+> [!IMPORTANT]
+> **All long option names now use hyphens instead of underscores** (e.g. `--draft-mode`, not `--draft_mode`), and `--cpus` has been replaced by `-c`/`--threads` in every program. Scripts written for older versions will need to be updated - old-style flags are now rejected as unrecognized arguments.
+
+* **New evolutionary statistics in zol:** McDonald-Kreitman test statistics (Dn, Ds, Pn, Ps, neutrality index, direction of selection, and Fisher's exact P-value) when comparative analysis is requested, and gene-wide dN/dS estimates (MG94 and FUBAR-based) when selection analysis is requested.
+* **New annotation database:** DefenseFinder models for anti-phage defense system genes.
+* **Interactive zol heatmap:** zol now writes `Final_Results/Heatmap_Overview.html` instead of a static PDF heatmap.
+* **No more R dependency:** static figures in fai, cgc, and salt are now created with matplotlib.
+* **New color tracks in cgc and cgcg:** bgc_score, viral_score, busted_pval, avg_nuc_identity, avg_prot_identity, std_prot_identity, and prot_nuc_identity_ratio.
+* **New fai options:** `-dic`/`--diamond-index-chunks` and `-skpv`/`--skip-key-protein-validation`.
+
 ## Overview of Programs in the *zol* Suite:
 
 ### Prepare Target Genomes (prepTG)
@@ -30,7 +42,7 @@
 
 ### Zoom on Locus (zol)
 
-**`zol`** is a program to create table reports showing ortholog group conservation, annotation, and evolutionary stats for any gene-cluster or locus of interest. At it's core it performs ortholog group inference de novo across gene-cluster instances similar to [CORASON](https://github.com/nselem/corason), but uses an InParanoid-like algorithm. Tables are similar but currently more in-depth and feature some different statistics than lsaBGC-PopGene reports. zol produces a basic heatmap, but for more publication-ready figures - please see cgc or cgcg - which can produce summarized visualizations of large numbrs of homologous gene clusters. If fai is used for finding the gene cluster instances to input into zol, then zol can also filter genes or gene cluster instances which are potentially incomplete due to being located near a scaffold edge. zol also has an option to use skani to select representative gene clusters and ease computational requirements, together with an option for re-inflation to incoporate proteins from non-representative gene cluster instances into ortholog groups using CD-HIT clustering. Skipping In-Paranoid type ortholog group determination is also an option if users are limited in memory and aiming to process thousands of gene clusters, in which case CD-HIT clustering is used to determine protein clusters. 
+**`zol`** is a program to create table reports showing ortholog group conservation, annotation, and evolutionary stats for any gene-cluster or locus of interest. At its core it performs ortholog group inference de novo across gene-cluster instances similar to [CORASON](https://github.com/nselem/corason), but uses an InParanoid-like algorithm. Tables are similar but currently more in-depth and feature some different statistics than lsaBGC-PopGene reports. zol produces an interactive heatmap overview, but for more publication-ready figures - please see cgc or cgcg - which can produce summarized visualizations of large numbers of homologous gene clusters. If fai is used for finding the gene cluster instances to input into zol, then zol can also filter genes or gene cluster instances which are potentially incomplete due to being located near a scaffold edge. zol also has an option to use skani to select representative gene clusters and ease computational requirements, together with an option for re-inflation to incorporate proteins from non-representative gene cluster instances into ortholog groups using DIAMOND blastp. Skipping InParanoid-type ortholog group determination is also an option if users are limited in memory and aiming to process thousands of gene clusters, in which case DIAMOND cluster is used to determine protein clusters. 
 
 > [!IMPORTANT]
 > Critically, ***with the development of some key options, together, fai and zol enable high-throughput detection of orthologs across multi-species datasets comprising of thousands of genomes.***
